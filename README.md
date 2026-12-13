@@ -1,15 +1,17 @@
 # Startup internships and new grad jobs, 2027
 
-Open summer 2027 internships and 2027 new grad roles at startups worldwide, updated every day from each company's own careers page by [RemJobs](https://www.remjobs.works). 2,810 roles today.
+Open summer 2027 internships and 2027 new grad roles at startups worldwide, updated every day from each company's own careers page by [RemJobs](https://www.remjobs.works). 2,798 roles today.
 
-Updated 2026-12-12. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).
+Updated 2026-12-13. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).
 
 ## Summer 2027 internships
 
-2,240 open at startups. The 150 newest are below; every one is on [summer 2027 internships at startups](https://www.remjobs.works/jobs/internships/summer-2027).
+2,231 open at startups. The 150 newest are below; every one is on [summer 2027 internships at startups](https://www.remjobs.works/jobs/internships/summer-2027).
 
 | Company | Role | Location | Posted |
 | --- | --- | --- | --- |
+| [Terranova](https://www.remjobs.works/company/terranova) | [Controls/Robotics Intern – Summer 2027](https://www.remjobs.works/job/terranova/controls-robotics-intern-summer-2027-19c5f21f7919d935) | Berkeley, United States | 2026-12-12 |
+| [Terranova](https://www.remjobs.works/company/terranova) | [Embedded Systems Intern – Summer 2027](https://www.remjobs.works/job/terranova/embedded-systems-intern-summer-2027-74f20bd9e8b48e76) | Berkeley, United States | 2026-12-12 |
 | [Terranova](https://www.remjobs.works/company/terranova) | [Mechanical/Test Engineering Intern – Summer 2027](https://www.remjobs.works/job/terranova/mechanical-test-engineering-intern-summer-2027-b5f672991f15c7dd) | Berkeley, United States | 2026-12-12 |
 | [City and County of San Francisco](https://www.remjobs.works/company/city-and-county-of-san-francisco) | [Student Intern Program, Summer 2027 - Engineering, Architecture, Landscape Architecture, Construction Management, Project Management, and Land Surveying – Publi](https://www.remjobs.works/job/city-and-county-of-san-francisco/student-intern-program-summer-2027-engineering-architecture-landscape-architectu-6fad38caca780927) | Public Works | 2026-12-12 |
 | [Superior](https://www.remjobs.works/company/superior) | [Construction Assistant Project Manager Internship (Detroit, Michigan) - Summer 2027](https://www.remjobs.works/job/superior/construction-assistant-project-manager-internship-detroit-michigan-summer-2027-27c2325f7e1164b2) | Michigan, United States | 2026-12-12 |
@@ -26,6 +28,7 @@ Updated 2026-12-12. Spring, winter and fall internships, and more by role and co
 | [Formlabs](https://www.remjobs.works/company/formlabs) | [Industrial Design Intern (Summer 2027)](https://www.remjobs.works/job/formlabs/industrial-design-intern-summer-2027-1a725fbcc8f7a646) | Somerville, United States | 2026-12-11 |
 | [MetOx International, Inc.](https://www.remjobs.works/company/metox-international-inc) | [Mechanical Engineering Co-Op/Intern (Summer & Fall 2027)](https://www.remjobs.works/job/metox-international-inc/mechanical-engineering-co-op-intern-summer-and-fall-2027-2e78bed4484e5803) | Houston, United States | 2026-12-11 |
 | [Ursa Major](https://www.remjobs.works/company/ursa-major) | [2027 Summer Accounting Intern](https://www.remjobs.works/job/ursa-major/2027-summer-accounting-intern-0f437624f90af75d) | Berthoud, United States | 2026-12-11 |
+| [Timmons Group](https://www.remjobs.works/company/timmons-group) | [Land Survey Internship - Summer 2027](https://www.remjobs.works/job/timmons-group/land-survey-internship-summer-2027-c052108dd7c7eee6) | Elizabeth City, United States | 2026-12-11 |
 | [Rocket Lab](https://www.remjobs.works/company/rocket-lab) | [Flight Software Intern Summer 2027](https://www.remjobs.works/job/rocket-lab/flight-software-intern-summer-2027-ab981c411becc54a) | Long Beach, United States | 2026-12-11 |
 | [Woolpert](https://www.remjobs.works/company/woolpert) | [Urban Planning & Design Intern (Summer 2027)](https://www.remjobs.works/job/woolpert/urban-planning-and-design-intern-summer-2027-02f5654003723c80) | Cincinnati, United States | 2026-12-11 |
 | [KKR](https://www.remjobs.works/company/kkr-us) | [Insurance - Actuarial & Risk - 2027 Summer Analyst](https://www.remjobs.works/job/kkr-us/insurance-actuarial-and-risk-2027-summer-analyst-5f111abc6465167e) | Bermuda | 2026-12-11 |
@@ -157,13 +160,10 @@ Updated 2026-12-12. Spring, winter and fall internships, and more by role and co
 | [Civic](https://www.remjobs.works/company/civic-gb) | [Summer Interns 2027 - London](https://www.remjobs.works/job/civic-gb/summer-interns-2027-london-7054071b98247e91) | London, United Kingdom | 2026-12-08 |
 | [Civic](https://www.remjobs.works/company/civic-gb) | [Summer Interns 2027 - Leeds](https://www.remjobs.works/job/civic-gb/summer-interns-2027-leeds-7a8e7ae2a27b65df) | Leeds, United Kingdom | 2026-12-08 |
 | [Civic](https://www.remjobs.works/company/civic-gb) | [Summer Interns 2027 - Edinburgh](https://www.remjobs.works/job/civic-gb/summer-interns-2027-edinburgh-b85fb84f9343f39b) | Edinburgh, United Kingdom | 2026-12-08 |
-| [Civic](https://www.remjobs.works/company/civic-gb) | [Summer Interns 2027 - Glasgow](https://www.remjobs.works/job/civic-gb/summer-interns-2027-glasgow-e89851a142ca1333) | Glasgow, United Kingdom | 2026-12-08 |
-| [RTX](https://www.remjobs.works/company/rtx) | [Software Engineering Intern (Summer 2027)](https://www.remjobs.works/job/rtx/software-engineering-intern-summer-2027-c38515ab7445e33f) | cedar rapids, United States | 2026-12-08 |
-| [Civic](https://www.remjobs.works/company/civic-gb) | [Summer Interns 2027 - Dublin](https://www.remjobs.works/job/civic-gb/summer-interns-2027-dublin-9472e0a0d36a32b6) | Dublin, Ireland | 2026-12-08 |
 
 ## New grad and graduate roles for 2027
 
-570 open at startups. The 150 newest are below; every one is on [new grad and graduate roles for 2027 at startups](https://www.remjobs.works/jobs/new-grad/2027).
+567 open at startups. The 150 newest are below; every one is on [new grad and graduate roles for 2027 at startups](https://www.remjobs.works/jobs/new-grad/2027).
 
 | Company | Role | Location | Posted |
 | --- | --- | --- | --- |
