@@ -1,15 +1,16 @@
 # Startup internships and new grad jobs, 2027
 
-Open summer 2027 internships and 2027 new grad roles at startups worldwide, updated every day from each company's own careers page by [RemJobs](https://www.remjobs.works). 2,801 roles today.
+Open summer 2027 internships and 2027 new grad roles at startups worldwide, updated every day from each company's own careers page by [RemJobs](https://www.remjobs.works). 2,783 roles today.
 
-Updated 2026-12-19. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).
+Updated 2026-12-20. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).
 
 ## Summer 2027 internships
 
-2,228 open at startups. The 150 newest are below; every one is on [summer 2027 internships at startups](https://www.remjobs.works/jobs/internships/summer-2027).
+2,212 open at startups. The 150 newest are below; every one is on [summer 2027 internships at startups](https://www.remjobs.works/jobs/internships/summer-2027).
 
 | Company | Role | Location | Posted |
 | --- | --- | --- | --- |
+| [Public Knowledge](https://www.remjobs.works/company/public-knowledge) | [Summer 2027 Sherwin Lee Siy Tech Policy Internship](https://www.remjobs.works/job/public-knowledge/summer-2027-sherwin-lee-siy-tech-policy-internship-a4bca1d018e67721) | Washington, United States | 2026-12-20 |
 | [Impulse Space](https://www.remjobs.works/company/impulse) | [Accounting Internship (Summer 2027)](https://www.remjobs.works/job/impulse/accounting-internship-summer-2027-994cc589d4d72aed) | Redondo Beach, United States | 2026-12-19 |
 | [Hybron Technologies](https://www.remjobs.works/company/hybron-technologies) | [Business Development Internship (Summer 2027)](https://www.remjobs.works/job/hybron-technologies/business-development-internship-summer-2027-be6a5c1c32b965ad) | Hawthorne, United States | 2026-12-19 |
 | [Southern Poverty Law Center](https://www.remjobs.works/company/southern-poverty-law-center) | [Intern, State Community Organizer, Georgia State Office (Summer 2027)](https://www.remjobs.works/job/southern-poverty-law-center/intern-state-community-organizer-georgia-state-office-summer-2027-5682797aedb0669c) | Atlanta, United States (remote) | 2026-12-19 |
@@ -62,7 +63,6 @@ Updated 2026-12-19. Spring, winter and fall internships, and more by role and co
 | [Pacific Fusion](https://www.remjobs.works/company/pacific-fusion) | [Summer 2027 Pulsed Power Engineering Internship](https://www.remjobs.works/job/pacific-fusion/summer-2027-pulsed-power-engineering-internship-505371e26ef9f6f0) | Los Lunas, United States | 2026-12-18 |
 | [Superhuman](https://www.remjobs.works/company/superhuman) | [Software Engineer, Intern, Summer 2027](https://www.remjobs.works/job/superhuman/software-engineer-intern-summer-2027-28a2a66f18aa33e4) | Hub - Berlin | 2026-12-18 |
 | [Hybron Technologies](https://www.remjobs.works/company/hybron-technologies) | [Finance Internship / MBA Summer Associate (Summer 2027)](https://www.remjobs.works/job/hybron-technologies/finance-internship-mba-summer-associate-summer-2027-192babfcb82268ae) | Hawthorne, United States | 2026-12-18 |
-| [Michaud, Cooley, Erickson & Associates, LLC](https://www.remjobs.works/company/michaud-cooley-erickson-and-associates-llc) | [Electrical Design Internship- Summer 2027](https://www.remjobs.works/job/michaud-cooley-erickson-and-associates-llc/electrical-design-internship-summer-2027-9b2bf428e4b0360d) | Minneapolis, United States | 2026-12-18 |
 | [Cotton](https://www.remjobs.works/company/cotton) | [Summer 2027 Internship](https://www.remjobs.works/job/cotton/summer-2027-internship-3b162e96ca5c8ded) | Houston, United States | 2026-12-18 |
 | [SSM Industries](https://www.remjobs.works/company/ssm-industries) | [Mechanical Engineering Intern - Summer 2027](https://www.remjobs.works/job/ssm-industries/mechanical-engineering-intern-summer-2027-47dd5547f888d825) | Carlisle, United States | 2026-12-18 |
 | [SSM Industries](https://www.remjobs.works/company/ssm-industries) | [Mechanical Engineering Intern - Summer 2027](https://www.remjobs.works/job/ssm-industries/mechanical-engineering-intern-summer-2027-b5aee7204180cada) | Wilmington, United States | 2026-12-18 |
@@ -163,12 +163,13 @@ Updated 2026-12-19. Spring, winter and fall internships, and more by role and co
 
 ## New grad and graduate roles for 2027
 
-573 open at startups. The 150 newest are below; every one is on [new grad and graduate roles for 2027 at startups](https://www.remjobs.works/jobs/new-grad/2027).
+571 open at startups. The 150 newest are below; every one is on [new grad and graduate roles for 2027 at startups](https://www.remjobs.works/jobs/new-grad/2027).
 
 | Company | Role | Location | Posted |
 | --- | --- | --- | --- |
 | [Hedge](https://www.remjobs.works/company/hedge) | [Business Development Representative (BDR/SDR), December 2026 to January 2027 Graduates](https://www.remjobs.works/job/hedge/business-development-representative-bdr-sdr-december-2026-to-january-2027-gradua-aab2ab02b9269c72) | San Francisco, United States | 2026-12-18 |
 | [Hedge](https://www.remjobs.works/company/hedge) | [Business Development Representative (BDR/SDR), May to June 2027 Graduates](https://www.remjobs.works/job/hedge/business-development-representative-bdr-sdr-may-to-june-2027-graduates-ba603e5a6d39ebfc) | San Francisco, United States | 2026-12-18 |
+| [DREAM](https://www.remjobs.works/company/dream) | [[School Year 2027-2028] 5th Grade Teacher](https://www.remjobs.works/job/dream/school-year-2027-2028-5th-grade-teacher-44d9429b540e615d) | United States | 2026-12-18 |
 | [The Bishop's School](https://www.remjobs.works/company/the-bishops-school) | [Assistant Coaches - Spring Sports 2027, Grades 6-12](https://www.remjobs.works/job/the-bishops-school/assistant-coaches-spring-sports-2027-grades-6-12-0d5daa4b28cd0367) | La Jolla, United States | 2026-12-18 |
 | [Gestalt Community Schools](https://www.remjobs.works/company/gestalt-community-schools) | [SY 2026-2027 Middle School ELA Teacher (7th Grade)](https://www.remjobs.works/job/gestalt-community-schools/sy-2026-2027-middle-school-ela-teacher-7th-grade-e10166801e439ad4) | Memphis, United States | 2026-12-18 |
 | [Prodeo Academy](https://www.remjobs.works/company/prodeo-academy) | [Middle School Science Teacher (Grades 5-8) (2027-28 School Year)](https://www.remjobs.works/job/prodeo-academy/middle-school-science-teacher-grades-5-8-2027-28-school-year-0b8f06f332c4b505) | St. Paul, United States | 2026-12-18 |
@@ -316,7 +317,6 @@ Updated 2026-12-19. Spring, winter and fall internships, and more by role and co
 | [Mastery Charter Schools](https://www.remjobs.works/company/mastery-charter-schools) | [High School Science Teacher - 9th-12th Grade - 2027/2028 School Year](https://www.remjobs.works/job/mastery-charter-schools/high-school-science-teacher-9th-12th-grade-2027-2028-school-year-b6431cf0cf28a81e) | Philadelphia, United States | 2026-11-18 |
 | [Mastery Charter Schools](https://www.remjobs.works/company/mastery-charter-schools) | [Middle School Science Teacher - 6th-8th Grade - 2027/2028 School Year](https://www.remjobs.works/job/mastery-charter-schools/middle-school-science-teacher-6th-8th-grade-2027-2028-school-year-d90360bb7a338834) | Camden, United States | 2026-11-18 |
 | [Mastery Charter Schools](https://www.remjobs.works/company/mastery-charter-schools) | [Middle School Science Teacher - 6th-8th Grade - 2027/2028 School Year](https://www.remjobs.works/job/mastery-charter-schools/middle-school-science-teacher-6th-8th-grade-2027-2028-school-year-bd717abb7afd2df3) | Philadelphia, United States | 2026-11-18 |
-| [Mastery Charter Schools](https://www.remjobs.works/company/mastery-charter-schools) | [Elementary Science Teacher - 3rd-5th Grade - 2027/2028 School Year](https://www.remjobs.works/job/mastery-charter-schools/elementary-science-teacher-3rd-5th-grade-2027-2028-school-year-0b13bae27fb8a8e0) | Camden, United States | 2026-11-18 |
 
 ## How this list is made
 
