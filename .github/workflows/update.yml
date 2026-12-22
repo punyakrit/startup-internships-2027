@@ -14,10 +14,11 @@ jobs:
         with:
           node-version: 22
       - run: node build.mjs
+      - run: node build-india.mjs
       - name: Commit if changed
         run: |
           git config user.name "remjobs-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add README.md
+          git add README.md INDIA.md india-freshers.json
           git diff --cached --quiet || git commit -m "Update the list ($(date -u +%F))"
           git push

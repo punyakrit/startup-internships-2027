@@ -44,6 +44,8 @@ const readme = [
   "",
   `Updated ${today}. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).`,
   "",
+  "**In India?** [Fresher jobs and internships in India](INDIA.md), with links straight to each company's own page.",
+  "",
   ...sections,
   "## How this list is made",
   "",
