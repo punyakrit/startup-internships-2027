@@ -1,10 +1,10 @@
 # Fresher jobs and internships in India
 
-176 open right now: 62 jobs and 114 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
+174 open right now: 62 jobs and 112 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
 
-Checked 2026-12-22. Closed jobs are removed every day.
+Checked 2026-12-23. Closed jobs are removed every day.
 
-[Tech](#tech) (14) · [Support and operations](#support-and-operations) (18) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (9) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (114)
+[Tech](#tech) (14) · [Support and operations](#support-and-operations) (18) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (9) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (112)
 
 ## Tech
 
@@ -127,14 +127,12 @@ Checked 2026-12-22. Closed jobs are removed every day.
 | [Product Operations Intern](https://nudge.keka.com/careers/jobdetails/100136) | [Justnudge](https://www.remjobs.works/company/justnudge) | Bengaluru | 0 to 1 year | 2026-12-11 |
 | [Intern](https://buddy4study.keka.com/careers/jobdetails/100037) | [Buddy4Study](https://www.remjobs.works/company/buddy4study) | Noida | 0 to 2 years | 2026-12-10 |
 | [Founders' Office Intern – Funding & Investor Relations](https://eyerov.keka.com/careers/jobdetails/173530) | [EyeROV Technologies](https://www.remjobs.works/company/eyerov-technologies) | Kochi | Freshers | 2026-12-10 |
-| [Company Secretary - Intern](https://iserveu.zohorecruit.in/jobs/Careers/67009000017894001/Company-Secretary-Intern) | [Iserveu](https://www.remjobs.works/company/iserveu) | Bhubaneswar | Freshers | 2026-12-10 |
 | [NATS Apprentice – Regulatory Affairs – Dossier and Dispatch Follow-up](https://rplglobal.zohorecruit.com/jobs/Careers/458372000016184015/JB-907-NATS-Apprentice-Regulatory-Affairs-Dossier-and-Dispatch-Follow-up) | [Rhydburg](https://www.remjobs.works/company/rhydburg) | Dehradun | Freshers | 2026-12-10 |
 | [Growth Marketing Intern](https://lambdatest.keka.com/careers/jobdetails/149763) | [TestMu AI](https://www.remjobs.works/company/testmu-ai) | Noida | 0 to 1 year | 2026-12-10 |
 | [Software Development (Apprentice) - 2026 Freshers](https://cloudkaptan.keka.com/careers/jobdetails/125786) | [CloudKaptan](https://www.remjobs.works/company/cloudkaptan) | Kolkata | 2026 batch | 2026-12-09 |
 | [IT Support Intern (Fresher)](https://apply.workable.com/j/C6FC487E28) | [Maxwellenergy](https://www.remjobs.works/company/maxwellenergy) | Bengaluru | Freshers | 2026-12-09 |
 | [Talent Operations Intern](https://jobs.lever.co/weekdayworks/d56737af-cbf0-4e8f-afcd-e30df76c092f) | [Weekday](https://www.remjobs.works/company/weekday) | India (remote) | 0 to 1 year | 2026-12-09 |
 | [Intern - Growth Strategy](https://apply.workable.com/j/1ECE060587) | [Innovaccer](https://www.remjobs.works/company/innovaccer) | Noida | Students | 2026-12-08 |
-| [Video Editor-Hindi - Intern(Gyan Tv)](https://apply.workable.com/j/D5CC5954FD) | [Lokal](https://www.remjobs.works/company/lokal) | Bengaluru | Freshers | 2026-12-08 |
 | [Scrum Master Intern](https://finacplus.keka.com/careers/jobdetails/173084) | [FinacPlus](https://www.remjobs.works/company/finacplus) | Bengaluru | Final-year students | 2026-12-07 |
 | [HR Intern](https://melss.zohorecruit.in/jobs/Careers/24263000012827346/HR-Intern) | [MEL Systems and Services Ltd](https://www.remjobs.works/company/mel-systems-and-services-ltd) | Chennai | Freshers | 2026-12-07 |
 | [Intern - Export (International Business Development)](https://bizhero.keka.com/careers/jobdetails/148935) | [Bizhero](https://www.remjobs.works/company/bizhero) | Kolkata | 0 to 2 years | 2026-12-05 |
