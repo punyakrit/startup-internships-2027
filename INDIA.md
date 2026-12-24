@@ -1,10 +1,10 @@
 # Fresher jobs and internships in India
 
-174 open right now: 62 jobs and 112 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
+172 open right now: 60 jobs and 112 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
 
-Checked 2026-12-23. Closed jobs are removed every day.
+Checked 2026-12-24. Closed jobs are removed every day.
 
-[Tech](#tech) (14) · [Support and operations](#support-and-operations) (18) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (9) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (112)
+[Tech](#tech) (14) · [Support and operations](#support-and-operations) (17) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (112)
 
 ## Tech
 
@@ -31,7 +31,6 @@ Checked 2026-12-23. Closed jobs are removed every day.
 | --- | --- | --- | --- | --- |
 | [Author Support Associate](https://notionpress.zohorecruit.com/jobs/Careers/842034000001584059/Author-Support-Associate) | [notion press](https://www.remjobs.works/company/notion-press) | Chennai | 0 to 2 years | 2026-12-22 |
 | [Associate Technical Support Engineer(BBA/BA/Bcom/BSc/BCA)](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8959757002) | [ChargePoint](https://www.remjobs.works/company/chargepoint) | Bengaluru | Freshers | 2026-12-21 |
-| [Backend Support - JR Executive (0 to 2 Years)](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2340998) | [Waste Management, Inc](https://www.remjobs.works/company/waste-management-inc) | Gurugram | Freshers | 2026-12-21 |
 | [Shipping- India Junior Analyst, Process](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2349585) | [Waste Management, Inc](https://www.remjobs.works/company/waste-management-inc) | Gurugram | 0 to 2 years | 2026-12-21 |
 | [Junior Technical Support Analyst](https://leptonsoftware.keka.com/careers/jobdetails/100803) | [Lepton Software](https://www.remjobs.works/company/lepton-software) | Gurugram | 0 to 2 years | 2026-12-18 |
 | [Associate - Freight Forwarding](https://stockarea.zohorecruit.in/jobs/Careers/89914000003458099/Associate-Freight-Forwarding) | [Stockarea (Meinigar Technologies Pvt Ltd)](https://www.remjobs.works/company/stockarea-meinigar-technologies-pvt-ltd) | Chennai | 0 to 2 years | 2026-12-15 |
@@ -64,7 +63,6 @@ Checked 2026-12-23. Closed jobs are removed every day.
 | Job (apply on the company's page) | Company | Place | Experience | Posted |
 | --- | --- | --- | --- | --- |
 | [KYC Verification Associate](https://finnable.keka.com/careers/jobdetails/78928) | [Finnable](https://www.remjobs.works/company/finnable) | Bengaluru | Freshers | 2026-12-21 |
-| [Associate 2-SUT Compliance](https://ejgk.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3R/job/30052342) | [KPMG Global Services](https://www.remjobs.works/company/kpmg-global-services) | Bengaluru | 0 to 2 years | 2026-12-21 |
 | [Legal & Compliance Associate](https://cloudthat.keka.com/careers/jobdetails/150459) | [CloudThat](https://www.remjobs.works/company/cloudthat) | Bengaluru | 0 to 2 years | 2026-12-18 |
 | [Finance & Accounts Associate](https://prapermedia.keka.com/careers/jobdetails/83644) | [Praper](https://www.remjobs.works/company/praper) | Mohali | 0 to 1 year | 2026-12-04 |
 | [Business Finance Associate](https://blitznow.keka.com/careers/jobdetails/172387) | [Blitz](https://www.remjobs.works/company/blitz-in) | Bengaluru | Freshers | 2026-12-01 |
