@@ -1,16 +1,15 @@
 # Fresher jobs and internships in India
 
-172 open right now: 60 jobs and 112 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
+169 open right now: 58 jobs and 111 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
 
-Checked 2026-12-24. Closed jobs are removed every day.
+Checked 2026-12-25. Closed jobs are removed every day.
 
-[Tech](#tech) (14) · [Support and operations](#support-and-operations) (17) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (112)
+[Tech](#tech) (13) · [Support and operations](#support-and-operations) (16) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (111)
 
 ## Tech
 
 | Job (apply on the company's page) | Company | Place | Experience | Posted |
 | --- | --- | --- | --- | --- |
-| [Junior Data Engineer](https://classic.keka.com/careers/jobdetails/101296) | [Classic](https://www.remjobs.works/company/classic) | Kochi | Up to 1 year | 2026-12-21 |
 | [Associate Information Security Analyst](https://jobs.smartrecruiters.com/eurofins/744000167155999-associate-information-security-analyst) | [Eurofins](https://www.remjobs.works/company/eurofins) | Bengaluru | 0 to 2 years | 2026-12-15 |
 | [Associate Engineer - IT Infra](https://cyientdlm.zohorecruit.com/jobs/Careers/710042000014650001/Associate-Engineer-IT-Infra) | [Cyient DLM Limited](https://www.remjobs.works/company/cyient-dlm-limited) | Mysuru | Freshers | 2026-12-14 |
 | [Associate - Product Management](https://jobs.lever.co/z1tech/2f1c2593-c765-4bdc-b7dd-e1cd1a3d5afb) | [Z1 Tech](https://www.remjobs.works/company/z1-tech) | Gurugram | Up to 1 year | 2026-12-08 |
@@ -31,7 +30,6 @@ Checked 2026-12-24. Closed jobs are removed every day.
 | --- | --- | --- | --- | --- |
 | [Author Support Associate](https://notionpress.zohorecruit.com/jobs/Careers/842034000001584059/Author-Support-Associate) | [notion press](https://www.remjobs.works/company/notion-press) | Chennai | 0 to 2 years | 2026-12-22 |
 | [Associate Technical Support Engineer(BBA/BA/Bcom/BSc/BCA)](https://www.chargepoint.com/about/opportunities/job/?gh_jid=8959757002) | [ChargePoint](https://www.remjobs.works/company/chargepoint) | Bengaluru | Freshers | 2026-12-21 |
-| [Shipping- India Junior Analyst, Process](https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2349585) | [Waste Management, Inc](https://www.remjobs.works/company/waste-management-inc) | Gurugram | 0 to 2 years | 2026-12-21 |
 | [Junior Technical Support Analyst](https://leptonsoftware.keka.com/careers/jobdetails/100803) | [Lepton Software](https://www.remjobs.works/company/lepton-software) | Gurugram | 0 to 2 years | 2026-12-18 |
 | [Associate - Freight Forwarding](https://stockarea.zohorecruit.in/jobs/Careers/89914000003458099/Associate-Freight-Forwarding) | [Stockarea (Meinigar Technologies Pvt Ltd)](https://www.remjobs.works/company/stockarea-meinigar-technologies-pvt-ltd) | Chennai | 0 to 2 years | 2026-12-15 |
 | [Associate – Customer Success](https://iamneo.keka.com/careers/jobdetails/162789) | [iamneo](https://www.remjobs.works/company/iamneo) | Delhi | Freshers | 2026-12-11 |
@@ -126,7 +124,6 @@ Checked 2026-12-24. Closed jobs are removed every day.
 | [Intern](https://buddy4study.keka.com/careers/jobdetails/100037) | [Buddy4Study](https://www.remjobs.works/company/buddy4study) | Noida | 0 to 2 years | 2026-12-10 |
 | [Founders' Office Intern – Funding & Investor Relations](https://eyerov.keka.com/careers/jobdetails/173530) | [EyeROV Technologies](https://www.remjobs.works/company/eyerov-technologies) | Kochi | Freshers | 2026-12-10 |
 | [NATS Apprentice – Regulatory Affairs – Dossier and Dispatch Follow-up](https://rplglobal.zohorecruit.com/jobs/Careers/458372000016184015/JB-907-NATS-Apprentice-Regulatory-Affairs-Dossier-and-Dispatch-Follow-up) | [Rhydburg](https://www.remjobs.works/company/rhydburg) | Dehradun | Freshers | 2026-12-10 |
-| [Growth Marketing Intern](https://lambdatest.keka.com/careers/jobdetails/149763) | [TestMu AI](https://www.remjobs.works/company/testmu-ai) | Noida | 0 to 1 year | 2026-12-10 |
 | [Software Development (Apprentice) - 2026 Freshers](https://cloudkaptan.keka.com/careers/jobdetails/125786) | [CloudKaptan](https://www.remjobs.works/company/cloudkaptan) | Kolkata | 2026 batch | 2026-12-09 |
 | [IT Support Intern (Fresher)](https://apply.workable.com/j/C6FC487E28) | [Maxwellenergy](https://www.remjobs.works/company/maxwellenergy) | Bengaluru | Freshers | 2026-12-09 |
 | [Talent Operations Intern](https://jobs.lever.co/weekdayworks/d56737af-cbf0-4e8f-afcd-e30df76c092f) | [Weekday](https://www.remjobs.works/company/weekday) | India (remote) | 0 to 1 year | 2026-12-09 |
