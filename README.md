@@ -1,14 +1,14 @@
 # Startup internships and new grad jobs, 2027
 
-Open summer 2027 internships and 2027 new grad roles at startups worldwide, updated every day from each company's own careers page by [RemJobs](https://www.remjobs.works). 2,850 roles today.
+Open summer 2027 internships and 2027 new grad roles at startups worldwide, updated every day from each company's own careers page by [RemJobs](https://www.remjobs.works). 2,849 roles today.
 
-Updated 2026-12-26. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).
+Updated 2026-12-27. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).
 
 **In India?** [Fresher jobs and internships in India](INDIA.md), with links straight to each company's own page.
 
 ## Summer 2027 internships
 
-2,203 open at startups. The 150 newest are below; every one is on [summer 2027 internships at startups](https://www.remjobs.works/jobs/internships/summer-2027).
+2,202 open at startups. The 150 newest are below; every one is on [summer 2027 internships at startups](https://www.remjobs.works/jobs/internships/summer-2027).
 
 | Company | Role | Location | Posted |
 | --- | --- | --- | --- |
@@ -131,7 +131,6 @@ Updated 2026-12-26. Spring, winter and fall internships, and more by role and co
 | [DC Advisory](https://www.remjobs.works/company/dc-advisory) | [2027 Investment Banking Summer Associate (Washington DC)](https://www.remjobs.works/job/dc-advisory/2027-investment-banking-summer-associate-washington-dc-b69b41c49bedbe7a) | Washington, United States | 2026-12-21 |
 | [Consigli Construction](https://www.remjobs.works/company/consigli-construction) | [VDC Intern (Summer 2027)](https://www.remjobs.works/job/consigli-construction/vdc-intern-summer-2027-90abc24ea34da337) | Milford, United States | 2026-12-21 |
 | [Public Knowledge](https://www.remjobs.works/company/public-knowledge) | [Summer 2027 Sherwin Lee Siy Tech Policy Internship](https://www.remjobs.works/job/public-knowledge/summer-2027-sherwin-lee-siy-tech-policy-internship-a4bca1d018e67721) | Washington, United States | 2026-12-20 |
-| [RTX](https://www.remjobs.works/company/rtx) | [Cyber/Electromagnetic Warfare Research Engineer – Summer 2027 Graduate Intern (Onsite)](https://www.remjobs.works/job/rtx/cyber-electromagnetic-warfare-research-engineer-summer-2027-graduate-intern-onsi-7e3627f7d071d51b) | cambridge, United States | 2026-12-20 |
 | [Impulse Space](https://www.remjobs.works/company/impulse) | [Accounting Internship (Summer 2027)](https://www.remjobs.works/job/impulse/accounting-internship-summer-2027-994cc589d4d72aed) | Redondo Beach, United States | 2026-12-19 |
 | [Hybron Technologies](https://www.remjobs.works/company/hybron-technologies) | [Business Development Internship (Summer 2027)](https://www.remjobs.works/job/hybron-technologies/business-development-internship-summer-2027-be6a5c1c32b965ad) | Hawthorne, United States | 2026-12-19 |
 | [Southern Poverty Law Center](https://www.remjobs.works/company/southern-poverty-law-center) | [Intern, State Community Organizer, Georgia State Office (Summer 2027)](https://www.remjobs.works/job/southern-poverty-law-center/intern-state-community-organizer-georgia-state-office-summer-2027-5682797aedb0669c) | Atlanta, United States (remote) | 2026-12-19 |
@@ -162,6 +161,7 @@ Updated 2026-12-26. Spring, winter and fall internships, and more by role and co
 | [Southern Poverty Law Center](https://www.remjobs.works/company/southern-poverty-law-center) | [Intern, Development - Major Gifts and Institutional Giving (Summer 2027)](https://www.remjobs.works/job/southern-poverty-law-center/intern-development-major-gifts-and-institutional-giving-summer-2027-0d3c79c2e8bd6e50) | Atlanta, United States (remote) | 2026-12-18 |
 | [Sunset Studios](https://www.remjobs.works/company/sunset-studios) | [2027 NextGen Summer Internship - Information Technology (IT)](https://www.remjobs.works/job/sunset-studios/2027-nextgen-summer-internship-information-technology-it-ce68ed88a863ab48) | Hollywood CA, United States | 2026-12-18 |
 | [Southern Poverty Law Center](https://www.remjobs.works/company/southern-poverty-law-center) | [Intern, Intelligence Project - History, Advocacy and Extremist Research (Summer 2027)](https://www.remjobs.works/job/southern-poverty-law-center/intern-intelligence-project-history-advocacy-and-extremist-research-summer-2027-c437234c1a5eacf2) | Atlanta, United States | 2026-12-18 |
+| [Rubrik](https://www.remjobs.works/company/rubrik) | [Product Management Strategy Intern (MBA), Summer 2027](https://www.remjobs.works/job/rubrik/product-management-strategy-intern-mba-summer-2027-95a75ca4f390837d) | Palo Alto, United States | 2026-12-18 |
 
 ## New grad and graduate roles for 2027
 
