@@ -1,17 +1,18 @@
 # Startup internships and new grad jobs, 2027
 
-Open summer 2027 internships and 2027 new grad roles at startups worldwide, updated every day from each company's own careers page by [RemJobs](https://www.remjobs.works). 2,849 roles today.
+Open summer 2027 internships and 2027 new grad roles at startups worldwide, updated every day from each company's own careers page by [RemJobs](https://www.remjobs.works). 2,853 roles today.
 
-Updated 2026-12-27. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).
+Updated 2026-12-28. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).
 
 **In India?** [Fresher jobs and internships in India](INDIA.md), with links straight to each company's own page.
 
 ## Summer 2027 internships
 
-2,202 open at startups. The 150 newest are below; every one is on [summer 2027 internships at startups](https://www.remjobs.works/jobs/internships/summer-2027).
+2,206 open at startups. The 150 newest are below; every one is on [summer 2027 internships at startups](https://www.remjobs.works/jobs/internships/summer-2027).
 
 | Company | Role | Location | Posted |
 | --- | --- | --- | --- |
+| [South China Morning Post](https://www.remjobs.works/company/south-china-morning-post) | [SCMP Summer Internship Programme 2027](https://www.remjobs.works/job/south-china-morning-post/scmp-summer-internship-programme-2027-f3731548d1bb1dcc) | Hong Kong, Hong Kong SAR China | 2026-12-28 |
 | [CAMBA](https://www.remjobs.works/company/camba) | [Housing Legal Internship, Summer 2027- CAMBA Legal Services (CLS)](https://www.remjobs.works/job/camba/housing-legal-internship-summer-2027-camba-legal-services-cls-0f93efc82c9fb09e) | Brooklyn, United States | 2026-12-25 |
 | [Calcium+Company](https://www.remjobs.works/company/calcium-company) | [2027 Pharm Fellow Summer Internship Program](https://www.remjobs.works/job/calcium-company/2027-pharm-fellow-summer-internship-program-e99c176f189eb082) | Philadelphia, United States | 2026-12-24 |
 | [Protocase Inc./45Drives Ltd.](https://www.remjobs.works/company/protocase-inc-45drives-ltd) | [Engineering Co-op Summer 2027](https://www.remjobs.works/job/protocase-inc-45drives-ltd/engineering-co-op-summer-2027-21b30cba670d4492) | Sydney, Canada | 2026-12-24 |
@@ -27,6 +28,7 @@ Updated 2026-12-27. Spring, winter and fall internships, and more by role and co
 | [KIPP DC](https://www.remjobs.works/company/kipp-dc) | [S3 Enrollment Compliance Intern (Summer 2027)](https://www.remjobs.works/job/kipp-dc/s3-enrollment-compliance-intern-summer-2027-d696eefaaacdd2dd) | Washington, United States | 2026-12-24 |
 | [KIPP DC](https://www.remjobs.works/company/kipp-dc) | [Equity & Inclusion Intern (Summer 2027)](https://www.remjobs.works/job/kipp-dc/equity-and-inclusion-intern-summer-2027-e18c8fc66d048c24) | Washington, United States | 2026-12-24 |
 | [KIPP DC](https://www.remjobs.works/company/kipp-dc) | [S3 Health & Compliance Intern (Summer 2027)](https://www.remjobs.works/job/kipp-dc/s3-health-and-compliance-intern-summer-2027-f54ab6ca7c0157df) | Washington, United States | 2026-12-24 |
+| [Waterfront Restoration LLC](https://www.remjobs.works/company/waterfront-restoration-llc) | [Communications & Marketing Intern - Summer 2027](https://www.remjobs.works/job/waterfront-restoration-llc/communications-and-marketing-intern-summer-2027-d40f89e966f4960b) | Long Lake, United States | 2026-12-24 |
 | [CLO Virtual Fashion](https://www.remjobs.works/company/clo-virtual-fashion) | [R&D, Summer Intern (2027) - US (On-Site)](https://www.remjobs.works/job/clo-virtual-fashion/r-and-d-summer-intern-2027-us-on-site-8f8c8033f19e5ef2) | United States | 2026-12-24 |
 | [Guardian RF](https://www.remjobs.works/company/guardian-rf) | [Engineering Intern (Summer 2027)](https://www.remjobs.works/job/guardian-rf/engineering-intern-summer-2027-4c9337689d9e8f91) | Washington, United States | 2026-12-24 |
 | [Realmlabs](https://www.remjobs.works/company/realmlabs) | [Machine Learning Research Intern (Spring/Summer 2027)](https://www.remjobs.works/job/realmlabs/machine-learning-research-intern-spring-summer-2027-a12b40dd2a0b5ec0) | Sunnyvale, United States | 2026-12-23 |
@@ -85,7 +87,6 @@ Updated 2026-12-27. Spring, winter and fall internships, and more by role and co
 | [tarte cosmetics](https://www.remjobs.works/company/tarte-cosmetics) | [Summer 2027 Events Internship](https://www.remjobs.works/job/tarte-cosmetics/summer-2027-events-internship-a62e1d3e29ee4ede) | New York, United States | 2026-12-23 |
 | [tarte cosmetics](https://www.remjobs.works/company/tarte-cosmetics) | [Summer 2027 Compliance Internship](https://www.remjobs.works/job/tarte-cosmetics/summer-2027-compliance-internship-ba1eb1388a50b0b1) | New York, United States | 2026-12-23 |
 | [tarte cosmetics](https://www.remjobs.works/company/tarte-cosmetics) | [Summer 2027 Graphic Design Internship to Founder & CEO](https://www.remjobs.works/job/tarte-cosmetics/summer-2027-graphic-design-internship-to-founder-and-ceo-d185c6025f9c07fa) | New York, United States | 2026-12-23 |
-| [Waterfront Restoration LLC](https://www.remjobs.works/company/waterfront-restoration-llc) | [Communications & Marketing Intern - Summer 2027](https://www.remjobs.works/job/waterfront-restoration-llc/communications-and-marketing-intern-summer-2027-d40f89e966f4960b) | Long Lake, United States | 2026-12-23 |
 | [tarte cosmetics](https://www.remjobs.works/company/tarte-cosmetics) | [Summer 2027 Quality Internship](https://www.remjobs.works/job/tarte-cosmetics/summer-2027-quality-internship-e00acd01298b1231) | New York, United States | 2026-12-23 |
 | [tarte cosmetics](https://www.remjobs.works/company/tarte-cosmetics) | [Summer 2027 Social Media Internship to Founder & CEO (NJ based)](https://www.remjobs.works/job/tarte-cosmetics/summer-2027-social-media-internship-to-founder-and-ceo-nj-based-f1a36bfb784b7b19) | Manasquan, United States | 2026-12-23 |
 | [tarte cosmetics](https://www.remjobs.works/company/tarte-cosmetics) | [Summer 2027 Accounting Internship](https://www.remjobs.works/job/tarte-cosmetics/summer-2027-accounting-internship-f84f07f43a118553) | New York, United States | 2026-12-23 |
@@ -137,7 +138,6 @@ Updated 2026-12-27. Spring, winter and fall internships, and more by role and co
 | [Investure](https://www.remjobs.works/company/investure) | [Software Engineer Intern Summer 2027](https://www.remjobs.works/job/investure/software-engineer-intern-summer-2027-6851ffc90ea27405) | Charlottesville, United States | 2026-12-18 |
 | [United Talent Agency](https://www.remjobs.works/company/united-talent-agency) | [2027 Summer Technology Internship](https://www.remjobs.works/job/united-talent-agency/2027-summer-technology-internship-882ac5fa64751181) | Los Angeles Office, United States | 2026-12-18 |
 | [National Immigration Law Center](https://www.remjobs.works/company/national-immigration-law-center) | [FirstGen Intern - Summer 2027 (Undergraduate Student Opportunity)](https://www.remjobs.works/job/national-immigration-law-center/firstgen-intern-summer-2027-undergraduate-student-opportunity-a9945cd1d46857ee) | United States | 2026-12-18 |
-| [DensityAI](https://www.remjobs.works/company/densityai) | [Technical Intern (Summer & Fall 2027)](https://www.remjobs.works/job/densityai/technical-intern-summer-and-fall-2027-53cd80e1b53a3c90) | Mountain View, United States | 2026-12-18 |
 | [Rubrik](https://www.remjobs.works/company/rubrik) | [Product Management Intern (Identity Resilience), Summer 2027](https://www.remjobs.works/job/rubrik/product-management-intern-identity-resilience-summer-2027-8b2854953c2323fd) | Palo Alto, United States | 2026-12-18 |
 | [Lučební závody Draslovka](https://www.remjobs.works/company/lucebni-zavody-draslovka) | [2027 Summer Engineering Internship](https://www.remjobs.works/job/lucebni-zavody-draslovka/2027-summer-engineering-internship-9aeab099fc9b513b) | Memphis, United States | 2026-12-18 |
 | [Crystal Dynamics](https://www.remjobs.works/company/crystal-dynamics) | [Production Intern [Summer 2027]](https://www.remjobs.works/job/crystal-dynamics/production-intern-summer-2027-3f37e42d8db2a4fe) | DNP-BoB, United States (remote) | 2026-12-18 |
