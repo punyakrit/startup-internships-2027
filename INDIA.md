@@ -1,10 +1,10 @@
 # Fresher jobs and internships in India
 
-167 open right now: 58 jobs and 109 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
+166 open right now: 58 jobs and 108 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
 
-Checked 2026-12-28. Closed jobs are removed every day.
+Checked 2026-12-29. Closed jobs are removed every day.
 
-[Tech](#tech) (13) · [Support and operations](#support-and-operations) (16) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (109)
+[Tech](#tech) (13) · [Support and operations](#support-and-operations) (16) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (108)
 
 ## Tech
 
@@ -147,7 +147,6 @@ Checked 2026-12-28. Closed jobs are removed every day.
 | [AI Engineer Intern](https://www.careers-page.com/bridgeit/job/3W87W69W) | [Bridgeit](https://www.remjobs.works/company/bridgeit-in) | Delhi | Recent graduates | 2026-12-02 |
 | [Intern Conceptualiser & Communication – Events](https://eclatindia.zohorecruit.com/jobs/Careers/382522000001484002/Intern-Conceptualiser-Communication-Events) | [Éclat](https://www.remjobs.works/company/eclat) | Mumbai | Freshers | 2026-12-02 |
 | [HR Trainee](https://icreativeaktiv.keka.com/careers/jobdetails/143002) | [iCreative Technologies & Aktiv Software](https://www.remjobs.works/company/icreative-technologies-and-aktiv-software) | Ahmedabad | Freshers | 2026-12-02 |
-| [Influencer Marketing Intern](https://changejar.applytojob.com/apply/hWwn72p2u4/Influencer-Marketing-Intern) | [Jar](https://www.remjobs.works/company/jar) | Bengaluru | 0 to 1 year | 2026-12-02 |
 | [Sales Intern - India](https://serverhubhr.applytojob.com/apply/jsrExNMv3H/Sales-Intern-India) | [ServerHub](https://www.remjobs.works/company/serverhub) | India | Students | 2026-12-02 |
 | [Research Analyst - Intern](https://cedar-consulting.zohorecruit.com/jobs/Careers/378964000024330140/Research-Analyst-Intern) | [Cedar Group](https://www.remjobs.works/company/cedar-group) | Mumbai | Recent graduates | 2026-12-01 |
 | [Performance Marketing Intern](https://cedar-consulting.zohorecruit.com/jobs/Careers/378964000025035001/Performance-Marketing-Intern) | [Cedar Group](https://www.remjobs.works/company/cedar-group) | Mumbai | Final-year students | 2026-12-01 |
