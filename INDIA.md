@@ -1,10 +1,10 @@
 # Fresher jobs and internships in India
 
-166 open right now: 58 jobs and 108 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
+163 open right now: 56 jobs and 107 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
 
-Checked 2026-12-29. Closed jobs are removed every day.
+Checked 2026-12-30. Closed jobs are removed every day.
 
-[Tech](#tech) (13) · [Support and operations](#support-and-operations) (16) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (108)
+[Tech](#tech) (13) · [Support and operations](#support-and-operations) (14) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (107)
 
 ## Tech
 
@@ -38,8 +38,6 @@ Checked 2026-12-29. Closed jobs are removed every day.
 | [Associate, Product Education Services](https://forterro.pinpointhq.com/en/postings/9e6221cb-f3a9-4548-8ed8-b973e774d7e0) | [Forterro](https://www.remjobs.works/company/forterro) | Bengaluru | 0 to 2 years | 2026-12-09 |
 | [Associate - Training Program](https://iamneo.keka.com/careers/jobdetails/173436) | [iamneo](https://www.remjobs.works/company/iamneo) | Delhi | Freshers | 2026-12-09 |
 | [Content Capture Automation Junior Analyst](https://jobs.ashbyhq.com/CUBE/db5a8350-e74f-47e9-90c9-8e161d071348) | [Cube](https://www.remjobs.works/company/cube) | Pondicherry | 0 to 1 year | 2026-12-08 |
-| [Service Operation - Associate](https://jobs.lever.co/paytm/21b116ee-3e3b-4abe-a104-31f2a456ca4d) | [Paytm](https://www.remjobs.works/company/paytm) | Noida | 0 to 2 years | 2026-12-04 |
-| [Settlement Holds Associate - Noida](https://jobs.lever.co/paytmpayments/a253e209-4e22-40e0-bd3b-19a40c8c6e6e) | [Paytm Payments Services](https://www.remjobs.works/company/paytm-payments-services) | Noida | 0 to 1 year | 2026-12-03 |
 | [Associate - Business Analyst](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20016) | [EXL](https://www.remjobs.works/company/exl) | Gurugram | 0 to 2 years | 2026-12-01 |
 | [Operations Associate](https://sharepal.zohorecruit.com/jobs/Careers/662422000002566001/Operations-Associate) | [Sharepal](https://www.remjobs.works/company/sharepal) | Bengaluru | 0 to 1 year | 2026-12-01 |
 | [Jr. Engineer](https://tempsens.zohorecruit.in/jobs/Careers/73610000009106207/Jr-Engineer) | [Tempsens Instruments India Limited](https://www.remjobs.works/company/tempsens-instruments-india-limited) | Udaipur | Freshers | 2026-11-30 |
@@ -150,7 +148,6 @@ Checked 2026-12-29. Closed jobs are removed every day.
 | [Sales Intern - India](https://serverhubhr.applytojob.com/apply/jsrExNMv3H/Sales-Intern-India) | [ServerHub](https://www.remjobs.works/company/serverhub) | India | Students | 2026-12-02 |
 | [Research Analyst - Intern](https://cedar-consulting.zohorecruit.com/jobs/Careers/378964000024330140/Research-Analyst-Intern) | [Cedar Group](https://www.remjobs.works/company/cedar-group) | Mumbai | Recent graduates | 2026-12-01 |
 | [Performance Marketing Intern](https://cedar-consulting.zohorecruit.com/jobs/Careers/378964000025035001/Performance-Marketing-Intern) | [Cedar Group](https://www.remjobs.works/company/cedar-group) | Mumbai | Final-year students | 2026-12-01 |
-| [Quadient Trainee](https://fci-ccm.zohorecruit.in/jobs/Careers/85750000017059477/Quadient-Trainee) | [FCI CCM](https://www.remjobs.works/company/fci-ccm) | Noida | Freshers | 2026-12-01 |
 | [Apprentice - Mechanical Engineer](https://jord.bamboohr.com/careers/421) | [Jord International](https://www.remjobs.works/company/jord-international) | Vadodara | 0 to 1 year | 2026-12-01 |
 | [Intern - People and Culture](https://kidvento.keka.com/careers/jobdetails/172346) | [Kidvento Education and Research](https://www.remjobs.works/company/kidvento-education-and-research) | Bengaluru | Freshers | 2026-12-01 |
 | [Sales Engineer Trainee - Electronics](https://melss.zohorecruit.in/jobs/Careers/24263000008858001/Sales-Engineer-Trainee-Electronics) | [MEL Systems and Services Ltd](https://www.remjobs.works/company/mel-systems-and-services-ltd) | Chennai | 0 to 1 year | 2026-12-01 |

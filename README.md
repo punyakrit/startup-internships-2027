@@ -1,19 +1,31 @@
 # Startup internships and new grad jobs, 2027
 
-Open summer 2027 internships and 2027 new grad roles at startups worldwide, updated every day from each company's own careers page by [RemJobs](https://www.remjobs.works). 2,842 roles today.
+Open summer 2027 internships and 2027 new grad roles at startups worldwide, updated every day from each company's own careers page by [RemJobs](https://www.remjobs.works). 2,849 roles today.
 
-Updated 2026-12-29. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).
+Updated 2026-12-30. Spring, winter and fall internships, and more by role and country: [startup internships](https://www.remjobs.works/jobs/internships).
 
 **In India?** [Fresher jobs and internships in India](INDIA.md), with links straight to each company's own page.
 
 ## Summer 2027 internships
 
-2,185 open at startups. The 150 newest are below; every one is on [summer 2027 internships at startups](https://www.remjobs.works/jobs/internships/summer-2027).
+2,191 open at startups. The 150 newest are below; every one is on [summer 2027 internships at startups](https://www.remjobs.works/jobs/internships/summer-2027).
 
 | Company | Role | Location | Posted |
 | --- | --- | --- | --- |
-| [Haptica Robotics](https://www.remjobs.works/company/haptica-robotics) | [Summer Intern 2027](https://www.remjobs.works/job/haptica-robotics/summer-intern-2027-012a120c38ff9d8d) | San Francisco, United States | 2026-12-29 |
+| [Ottawa Infotainment](https://www.remjobs.works/company/ottawa-infotainment) | [Ottawa Infotainment Internship Program – “Alligator Wrestling Program” (Summer 2027)](https://www.remjobs.works/job/ottawa-infotainment/ottawa-infotainment-internship-program-alligator-wrestling-program-summer-2027-880bb0a4a5096987) | Kanata, Canada | 2026-12-30 |
+| [Premier Roofing Company](https://www.remjobs.works/company/premier-roofing-company) | [2027 Paid Summer Internship – Sales Representative at Premier Roofing](https://www.remjobs.works/job/premier-roofing-company/2027-paid-summer-internship-sales-representative-at-premier-roofing-025e94ce3d80afff) | Johnston, United States | 2026-12-30 |
+| [Premier Roofing Company](https://www.remjobs.works/company/premier-roofing-company) | [2027 Paid Summer Internship – Sales Representative at Premier Roofing](https://www.remjobs.works/job/premier-roofing-company/2027-paid-summer-internship-sales-representative-at-premier-roofing-0cfe2db1e7f82529) | Minnetonka, United States | 2026-12-30 |
+| [Premier Roofing Company](https://www.remjobs.works/company/premier-roofing-company) | [2027 Paid Summer Internship – Sales Representative at Premier Roofing](https://www.remjobs.works/job/premier-roofing-company/2027-paid-summer-internship-sales-representative-at-premier-roofing-3b039a9f98a95f05) | Colorado Springs, United States | 2026-12-30 |
+| [Premier Roofing Company](https://www.remjobs.works/company/premier-roofing-company) | [2027 Paid Summer Internship – Sales Representative at Premier Roofing](https://www.remjobs.works/job/premier-roofing-company/2027-paid-summer-internship-sales-representative-at-premier-roofing-64f75f7a5325b2e1) | Omaha, United States | 2026-12-30 |
+| [Premier Roofing Company](https://www.remjobs.works/company/premier-roofing-company) | [2027 Paid Summer Internship – Sales Representative at Premier Roofing](https://www.remjobs.works/job/premier-roofing-company/2027-paid-summer-internship-sales-representative-at-premier-roofing-7c2d0c55bd8471fb) | Overland Park, United States | 2026-12-30 |
+| [Premier Roofing Company](https://www.remjobs.works/company/premier-roofing-company) | [2027 Paid Summer Internship – Sales Representative at Premier Roofing](https://www.remjobs.works/job/premier-roofing-company/2027-paid-summer-internship-sales-representative-at-premier-roofing-b80cb28c86dfc5b4) | Fort Collins, United States | 2026-12-30 |
+| [Aya Healthcare](https://www.remjobs.works/company/aya-healthcare) | [Finance Intern (Summer 2027)](https://www.remjobs.works/job/aya-healthcare/finance-intern-summer-2027-64df201b2c01c366) | San Diego, United States | 2026-12-29 |
+| [Aya Healthcare](https://www.remjobs.works/company/aya-healthcare) | [Accounting Intern (Summer 2027)](https://www.remjobs.works/job/aya-healthcare/accounting-intern-summer-2027-975bd151d2e24fd3) | San Diego, United States | 2026-12-29 |
+| [Richmond National](https://www.remjobs.works/company/richmond-national) | [HR Internship (Summer 2027)](https://www.remjobs.works/job/richmond-national/hr-internship-summer-2027-7ee8e054222fb4cc) | Glen Allen, United States | 2026-12-29 |
+| [Altis](https://www.remjobs.works/company/altis) | [Engineering Intern, Summer 2027](https://www.remjobs.works/job/altis/engineering-intern-summer-2027-2db83a64856ac7b9) | New York City, United States | 2026-12-29 |
 | [Neuron Industries](https://www.remjobs.works/company/neuron-industries) | [Intern, Summer 2027](https://www.remjobs.works/job/neuron-industries/intern-summer-2027-dda011b74fab83c6) | Gardena, United States | 2026-12-29 |
+| [Marriott International](https://www.remjobs.works/company/marriott-international) | [Food & Beverage Intern Summer 2027](https://www.remjobs.works/job/marriott-international/food-and-beverage-intern-summer-2027-c27d0df6a564f3bb) | Hilton Head Island, United States | 2026-12-29 |
+| [Waterfront Restoration LLC](https://www.remjobs.works/company/waterfront-restoration-llc) | [Communications Intern - Work with Lake Homeowners - Summer 2027](https://www.remjobs.works/job/waterfront-restoration-llc/communications-intern-work-with-lake-homeowners-summer-2027-c3f055bff9441472) | Long Lake, United States | 2026-12-29 |
 | [Formlabs](https://www.remjobs.works/company/formlabs) | [Social Media Producer Intern (Summer 2027)](https://www.remjobs.works/job/formlabs/social-media-producer-intern-summer-2027-125928f30239a394) | Somerville, United States | 2026-12-28 |
 | [Codal](https://www.remjobs.works/company/codal) | [Design Intern - Summer 2027 Internship](https://www.remjobs.works/job/codal/design-intern-summer-2027-internship-288a7eaa0fa5f149) | Chicago, United States | 2026-12-28 |
 | [Codal](https://www.remjobs.works/company/codal) | [Sales Intern - Summer 2027 Internship](https://www.remjobs.works/job/codal/sales-intern-summer-2027-internship-18693abd644631f9) | Chicago, United States | 2026-12-28 |
@@ -150,22 +162,10 @@ Updated 2026-12-29. Spring, winter and fall internships, and more by role and co
 | [Lučební závody Draslovka](https://www.remjobs.works/company/lucebni-zavody-draslovka) | [2027 Summer Engineering Internship](https://www.remjobs.works/job/lucebni-zavody-draslovka/2027-summer-engineering-internship-9aeab099fc9b513b) | Memphis, United States | 2026-12-18 |
 | [Crystal Dynamics](https://www.remjobs.works/company/crystal-dynamics) | [Production Intern [Summer 2027]](https://www.remjobs.works/job/crystal-dynamics/production-intern-summer-2027-3f37e42d8db2a4fe) | DNP-BoB, United States (remote) | 2026-12-18 |
 | [Apex Technology, Inc.](https://www.remjobs.works/company/apex-technology-inc) | [Software Engineering (FPGA) Internship (Summer 2027)](https://www.remjobs.works/job/apex-technology-inc/software-engineering-fpga-internship-summer-2027-8674df945b73671b) | Los Angeles, United States | 2026-12-18 |
-| [Antares](https://www.remjobs.works/company/antares) | [Communications Intern - Summer 2027](https://www.remjobs.works/job/antares/communications-intern-summer-2027-561e1fca49d9031a) | United States | 2026-12-18 |
-| [Crusoe](https://www.remjobs.works/company/crusoe) | [Procurement / Strategic Sourcing Intern, Summer 2027](https://www.remjobs.works/job/crusoe/procurement-strategic-sourcing-intern-summer-2027-6af3548b46248f00) | Denver, United States | 2026-12-18 |
-| [Rubrik](https://www.remjobs.works/company/rubrik) | [Sales Development Representative Internship, Summer 2027](https://www.remjobs.works/job/rubrik/sales-development-representative-internship-summer-2027-732de11aea989433) | Austin, United States | 2026-12-18 |
-| [Southern Poverty Law Center](https://www.remjobs.works/company/southern-poverty-law-center) | [Intern, Development - Digital Fundraising (Summer 2027)](https://www.remjobs.works/job/southern-poverty-law-center/intern-development-digital-fundraising-summer-2027-c947ee3ba1e81505) | Atlanta, United States (remote) | 2026-12-18 |
-| [Rubrik](https://www.remjobs.works/company/rubrik) | [Software Engineering Intern, Summer 2027](https://www.remjobs.works/job/rubrik/software-engineering-intern-summer-2027-f21b83d40902459b) | Palo Alto, United States | 2026-12-18 |
-| [Southern Poverty Law Center](https://www.remjobs.works/company/southern-poverty-law-center) | [Intern, Intelligence Project (Summer 2027)](https://www.remjobs.works/job/southern-poverty-law-center/intern-intelligence-project-summer-2027-169b961b00c8ac4e) | Atlanta, United States | 2026-12-18 |
-| [Sunset Studios](https://www.remjobs.works/company/sunset-studios) | [2027 NextGen Summer Internship - Studio Finance](https://www.remjobs.works/job/sunset-studios/2027-nextgen-summer-internship-studio-finance-1dda63355d918c0c) | Hollywood CA, United States | 2026-12-18 |
-| [Hudson Pacific Properties](https://www.remjobs.works/company/hudson-pacific-properties) | [2027 NextGen Summer Internship - Tax](https://www.remjobs.works/job/hudson-pacific-properties/2027-nextgen-summer-internship-tax-109e62595ca44607) | Los Angeles CA, United States | 2026-12-18 |
-| [Hudson Pacific Properties](https://www.remjobs.works/company/hudson-pacific-properties) | [2027 NextGen Summer Internship - Property Management and Operations](https://www.remjobs.works/job/hudson-pacific-properties/2027-nextgen-summer-internship-property-management-and-operations-878c440d54bf5bee) | Seattle, United States | 2026-12-18 |
-| [Hudson Pacific Properties](https://www.remjobs.works/company/hudson-pacific-properties) | [2027 NextGen Summer Internship - Property Management](https://www.remjobs.works/job/hudson-pacific-properties/2027-nextgen-summer-internship-property-management-c1b4a790ed0b7257) | Los Angeles CA, United States | 2026-12-18 |
-| [Hudson Pacific Properties](https://www.remjobs.works/company/hudson-pacific-properties) | [2027 NextGen Summer Internship - People and Culture](https://www.remjobs.works/job/hudson-pacific-properties/2027-nextgen-summer-internship-people-and-culture-533a34b44e1e768c) | Los Angeles CA, United States | 2026-12-18 |
-| [Hudson Pacific Properties](https://www.remjobs.works/company/hudson-pacific-properties) | [2027 NextGen Summer Internship - Marketing and Communications](https://www.remjobs.works/job/hudson-pacific-properties/2027-nextgen-summer-internship-marketing-and-communications-530f8f00d5a60677) | Los Angeles CA, United States | 2026-12-18 |
 
 ## New grad and graduate roles for 2027
 
-657 open at startups. The 150 newest are below; every one is on [new grad and graduate roles for 2027 at startups](https://www.remjobs.works/jobs/new-grad/2027).
+658 open at startups. The 150 newest are below; every one is on [new grad and graduate roles for 2027 at startups](https://www.remjobs.works/jobs/new-grad/2027).
 
 | Company | Role | Location | Posted |
 | --- | --- | --- | --- |
