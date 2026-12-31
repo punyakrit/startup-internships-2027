@@ -1,10 +1,10 @@
 # Fresher jobs and internships in India
 
-163 open right now: 56 jobs and 107 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
+159 open right now: 56 jobs and 103 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
 
-Checked 2026-12-30. Closed jobs are removed every day.
+Checked 2026-12-31. Closed jobs are removed every day.
 
-[Tech](#tech) (13) · [Support and operations](#support-and-operations) (14) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (107)
+[Tech](#tech) (13) · [Support and operations](#support-and-operations) (14) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (103)
 
 ## Tech
 
@@ -92,7 +92,6 @@ Checked 2026-12-30. Closed jobs are removed every day.
 | Job (apply on the company's page) | Company | Place | Experience | Posted |
 | --- | --- | --- | --- | --- |
 | [Alliance Executive -Intern](https://cloudthat.keka.com/careers/jobdetails/150812) | [CloudThat](https://www.remjobs.works/company/cloudthat) | Bengaluru | 0 to 1 year | 2026-12-22 |
-| [Platform Operations - Management Trainee](https://neolytix.applytojob.com/apply/QSDFTrmoJc/Platform-Operations-Management-Trainee) | [Neolytix](https://www.remjobs.works/company/neolytix) | Gurugram | 0 to 1 year | 2026-12-22 |
 | [Management Trainee, RCM](https://neolytix.applytojob.com/apply/rEqm9gKhpx/Management-Trainee-RCM) | [Neolytix](https://www.remjobs.works/company/neolytix) | Gurugram | 2026 batch | 2026-12-22 |
 | [Internship Interior Design - Chandigarh](https://simranboparai.zohorecruit.in/jobs/Careers/132063000003854370/Internship-Interior-Design-Chandigarh) | [SD Archtelier Private Limited](https://www.remjobs.works/company/sd-archtelier-private-limited) | Chandigarh | 0 to 1 year | 2026-12-22 |
 | [PRX- Insurance Intern](https://vasudhabusinesssolutions.zohorecruit.in/jobs/Careers/11447000016232049/PRX-Insurance-Intern) | [Vasudha Business Solutions ( HR/ Recruitment Consultants)](https://www.remjobs.works/company/vasudha-business-solutions-hr-recruitment-consultants) | Chandigarh | Freshers | 2026-12-22 |
@@ -110,8 +109,6 @@ Checked 2026-12-30. Closed jobs are removed every day.
 | [AR&D-Sample Management Trainee](https://scimplify.keka.com/careers/jobdetails/100704) | [Scimplify](https://www.remjobs.works/company/scimplify) | Bengaluru | Freshers | 2026-12-16 |
 | [Intern - Customer Support](https://wogom.keka.com/careers/jobdetails/174347) | [Wogom](https://www.remjobs.works/company/wogom) | Bengaluru | Freshers | 2026-12-16 |
 | [Intern - Agentic AI](https://jobs.ashbyhq.com/interview-kickstart/129ad76d-c5fd-4190-a5d9-688cafbe1916) | [Interview Kickstart](https://www.remjobs.works/company/interview-kickstart) | India (remote) | Recent graduates | 2026-12-15 |
-| [Intern – Alumni Relations](https://mavensilicon.keka.com/careers/jobdetails/94656) | [Maven Silicon](https://www.remjobs.works/company/maven-silicon) | Bengaluru | Freshers | 2026-12-15 |
-| [AI Intern - 6 Months Onsite Internship](https://apply.workable.com/j/7B13E288CD) | [Seekho](https://www.remjobs.works/company/seekho) | Bengaluru | Final-year students | 2026-12-15 |
 | [Trainee](https://3scsolution.keka.com/careers/jobdetails/133724) | [SS Supply Chain Solutions](https://www.remjobs.works/company/ss-supply-chain-solutions) | Gurugram | 0 to 1 year | 2026-12-15 |
 | [Sales & Marketing Associate (Interns)](https://icreativeaktiv.keka.com/careers/jobdetails/149979) | [iCreative Technologies & Aktiv Software](https://www.remjobs.works/company/icreative-technologies-and-aktiv-software) | Ahmedabad | Freshers | 2026-12-14 |
 | [L&D Intern](https://myoperator.zohorecruit.in/jobs/Careers/163599000038391515/L-D-Intern) | [MyOperator](https://www.remjobs.works/company/myoperator) | Noida | Freshers | 2026-12-14 |
@@ -133,7 +130,6 @@ Checked 2026-12-30. Closed jobs are removed every day.
 | [Graphic Designer - Intern](https://edmo.keka.com/careers/jobdetails/149206) | [EDMO](https://www.remjobs.works/company/edmo) | Noida | 0 to 1 year | 2026-12-04 |
 | [Product Analyst Intern](https://fairdealmarket.keka.com/careers/jobdetails/172846) | [Fairdeal](https://www.remjobs.works/company/fairdeal) | Gurugram | 0 to 1 year | 2026-12-04 |
 | [Product Designer Intern](https://fairdealmarket.keka.com/careers/jobdetails/172845) | [Fairdeal](https://www.remjobs.works/company/fairdeal) | Gurugram | 0 to 1 year | 2026-12-04 |
-| [Creative Scriptwriter Intern](https://changejar.applytojob.com/apply/1LGR8DFQxQ/Creative-Scriptwriter-Intern) | [Jar](https://www.remjobs.works/company/jar) | Bengaluru | 0 to 1 year | 2026-12-04 |
 | [Fullstack + AI Intern](https://mnrtechnologies.zohorecruit.in/jobs/Careers/189745000001430002/Fullstack-AI-Intern) | [MNR Technologies](https://www.remjobs.works/company/mnr-technologies) | India | Freshers | 2026-12-04 |
 | [Growth Research Intern](https://www.careers-page.com/abex-excellence-pvt-ltd/job/QXV697XR) | [Abex Excellence Pvt Ltd](https://www.remjobs.works/company/abex-excellence-pvt-ltd) | Chennai | Students | 2026-12-03 |
 | [Product and Strategy Trainee](https://www.careers-page.com/abex-excellence-pvt-ltd/job/V666WYY8) | [Abex Excellence Pvt Ltd](https://www.remjobs.works/company/abex-excellence-pvt-ltd) | Chennai | Freshers | 2026-12-03 |
