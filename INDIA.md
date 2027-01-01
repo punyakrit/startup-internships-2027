@@ -1,10 +1,10 @@
 # Fresher jobs and internships in India
 
-159 open right now: 56 jobs and 103 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
+158 open right now: 55 jobs and 103 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
 
-Checked 2026-12-31. Closed jobs are removed every day.
+Checked 2027-01-01. Closed jobs are removed every day.
 
-[Tech](#tech) (13) · [Support and operations](#support-and-operations) (14) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (103)
+[Tech](#tech) (13) · [Support and operations](#support-and-operations) (13) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (103)
 
 ## Tech
 
@@ -38,7 +38,6 @@ Checked 2026-12-31. Closed jobs are removed every day.
 | [Associate, Product Education Services](https://forterro.pinpointhq.com/en/postings/9e6221cb-f3a9-4548-8ed8-b973e774d7e0) | [Forterro](https://www.remjobs.works/company/forterro) | Bengaluru | 0 to 2 years | 2026-12-09 |
 | [Associate - Training Program](https://iamneo.keka.com/careers/jobdetails/173436) | [iamneo](https://www.remjobs.works/company/iamneo) | Delhi | Freshers | 2026-12-09 |
 | [Content Capture Automation Junior Analyst](https://jobs.ashbyhq.com/CUBE/db5a8350-e74f-47e9-90c9-8e161d071348) | [Cube](https://www.remjobs.works/company/cube) | Pondicherry | 0 to 1 year | 2026-12-08 |
-| [Associate - Business Analyst](https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/20016) | [EXL](https://www.remjobs.works/company/exl) | Gurugram | 0 to 2 years | 2026-12-01 |
 | [Operations Associate](https://sharepal.zohorecruit.com/jobs/Careers/662422000002566001/Operations-Associate) | [Sharepal](https://www.remjobs.works/company/sharepal) | Bengaluru | 0 to 1 year | 2026-12-01 |
 | [Jr. Engineer](https://tempsens.zohorecruit.in/jobs/Careers/73610000009106207/Jr-Engineer) | [Tempsens Instruments India Limited](https://www.remjobs.works/company/tempsens-instruments-india-limited) | Udaipur | Freshers | 2026-11-30 |
 | [Associate CX](https://exmyb.freshteam.com/jobs/POFUkuZrAzub/associate-cx) | [EMB Careers Portal](https://www.remjobs.works/company/emb-careers-portal) | Gurugram | Freshers | 2026-11-28 |
