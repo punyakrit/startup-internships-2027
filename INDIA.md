@@ -2,7 +2,7 @@
 
 158 open right now: 55 jobs and 103 internships that take freshers, students or people with up to 2 years of experience. Every link opens the company's own page. Free, no sign-up.
 
-Checked 2027-01-01. Closed jobs are removed every day.
+Checked 2027-01-02. Closed jobs are removed every day.
 
 [Tech](#tech) (13) · [Support and operations](#support-and-operations) (13) · [Marketing, sales and content](#marketing-sales-and-content) (6) · [HR and finance](#hr-and-finance) (8) · [Other office jobs](#other-office-jobs) (15) · [Internships](#internships) (103)
 
